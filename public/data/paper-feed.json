@@ -1,10 +1,114 @@
 {
   "version": 1,
-  "lastAttempt": "2026-11-18T20:44:19.282221+00:00",
-  "lastSuccess": "2026-11-18T20:44:19.282221+00:00",
+  "lastAttempt": "2026-11-22T07:08:28.408331+00:00",
+  "lastSuccess": "2026-11-22T07:08:28.408331+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261122T070828Z",
+      "createdAt": "2026-11-22T07:08:28.408331+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2611.25667",
+          "version": 1,
+          "title": "CauSyncVLA: Causal Latent World Modeling for Asynchronous Robot Control",
+          "summary": "Vision-Language-Action (VLA) policies must react while visual inference is still running. Overlapping computation and execution reduces waiting, yet leaves perceptual memory stale and successive action chunks disconnected. We present CauSyncVLA, an asynchronous dual-system controller that aligns perceptual-memory prediction and trajectory correction with actual robot execution. Rather than forecasting pixels or physical states, a Causal Latent World Model predicts current perceptual memory from delayed visual anchors and executed state-action history, supervised through action-sensitive distillation to retain the frozen expert's control response. Conditioned on this updated memory, Predictive Flow Warm-Starting (PFWS) aligns the unexecuted action horizon for single-step flow correction without extra training. On LIBERO-10, CauSyncVLA reaches 93.8% success at 5.04$\\times$ inference throughput, improving closed-loop robustness and robot motion smoothness.",
+          "authors": [
+            "Xu Pan",
+            "Chubin Zhang",
+            "Xingrui Yu",
+            "Runmin Lan",
+            "Zihao Wang",
+            "Wenkai Guo",
+            "Bofang Jia",
+            "Bo An",
+            "Ziwei Wang"
+          ],
+          "published": "2026-11-19T07:45:18Z",
+          "updated": "2026-11-19T07:45:18Z",
+          "url": "https://arxiv.org/abs/2611.25667",
+          "topics": [
+            "World Models",
+            "VLM"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2611.25898",
+          "version": 1,
+          "title": "Verifiable Logic in Medical LLMs: A Critical Review of Agentic Clinical Reasoning Optimization and Neuro-Symbolic Grounding",
+          "summary": "Clinical large language models are usually judged by whether the final answer is right. Yet a model can reach a fluent, plausible output through invalid reasoning that static benchmarks do not detect, and confident hallucination, causally invalid inference, and spurious demographic shortcuts can pass conventional evaluation. This critical review covers four paradigms in turn: how clinical hallucination arises and why static metrics miss it; the agentic hallucination cascade, in which multi-agent and tool-augmented systems propagate and amplify early reasoning errors; process reward modeling as step-level supervision; and neuro-symbolic grounding, in which formal logic engines, ontology reasoners, and knowledge graphs place verifiable constraints on neural output. Within their encoded domains, systems with symbolic veto layers offer guarantees that hold relative to their encoded knowledge, and they report large gains on the safety measures they use. These results come from single studies, mostly in simulated or small-sample settings, and are not directly comparable with neural baselines. Process reward models remain bounded by the statistics of their training data. We propose a conceptual framework that maps each agentic failure mode to a symbolic intervention point, and we argue that clinical AI safety depends substantially on system architecture. Because current regulation emphasizes performance and does not require verification of reasoning steps, we argue that responsible certification should also audit reasoning trajectories alongside accuracy on static benchmarks.",
+          "authors": [
+            "Youssef ElNahas",
+            "Adel Ammar",
+            "Soumaya Chaffar",
+            "Wadii Boulila"
+          ],
+          "published": "2026-11-19T10:49:23Z",
+          "updated": "2026-11-19T10:49:23Z",
+          "url": "https://arxiv.org/abs/2611.25898",
+          "topics": [
+            "AI Agent"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：tool-augmented"
+        },
+        {
+          "id": "2611.25671",
+          "version": 1,
+          "title": "LATER: Learning Action-Conditioned Temporal Evidence Retrieval for Predictive World Models",
+          "summary": "Early interactions can reveal physical properties that later observations no longer show. These properties can still gov- ern the effects of future actions. Inspired by the distinction between retention and selective readout in working mem- ory and cognitive science, we introduce LATER, an action- conditioned world model built on CF-JEPA. LATER stores completed real transitions in partitioned memories that remain fixed during candidate rollouts. A response bridge queries these memories using the current state and candidate action, while multi-cut auxiliary supervision trains the memory writ- ers. On distracted Two-Stage PushT, LATER raises terminal success from 15.5% to 25.0% over reconstructed CF-JEPA. In a separate comparison across six models and two scratch- training seeds, LATER achieves the lowest mean physical readout error in both clean and distracted views, reducing along-push mean absolute error (MAE) under distractors by 20.2% relative to CF-JEPA. Controlled history interventions show that later predictions depend on earlier physical evi- dence even when query observations and actions are fixed, with larger effects during pushing than waiting.",
+          "authors": [
+            "Zihan Zhou",
+            "Wenxi Xu",
+            "Qilin Wang",
+            "Hao Tang"
+          ],
+          "published": "2026-11-19T07:48:42Z",
+          "updated": "2026-11-19T07:48:42Z",
+          "url": "https://arxiv.org/abs/2611.25671",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2611.25927",
+          "version": 1,
+          "title": "Fast-JEPA: Advancing the Success-Latency Frontier for Latent World Models",
+          "summary": "Latent world models predict the outcomes of action sequences, but comparing candidate plans through recursive rollout remains expensive at test time. We introduce Fast-JEPA, a latent world model planning framework that advances the success-latency Pareto frontier of predictive search. Fast-JEPA reorganizes predictive computation to support effective action-sequence search at low planning cost. It constructs a goal-directed plan to guide search and directly predicts the outcomes of complete candidates for efficient comparison, avoiding recursive state rollout during refinement. Across PushT, Reacher, Cube, and TwoRoom, Fast-JEPA achieves 96.50% average success rate with 2.41x faster planning than INTACT. Search-budget sweeps show that its competitive success and low latency extend across candidate counts and refinement depths. We further introduce DynaGoal, a benchmark for evaluating world-model planning under dynamic out-of-distribution conditions, execution deadlines, and controlled response delays. Fast-JEPA achieves average success rates of 73.83% on DynaGoal-Shift and 87.67% on DynaGoal-Deadline, demonstrating the practical value of low-latency predictive planning under changing control conditions and execution-time constraints. Our code is available at https://github.com/Sofilyzia/Fast-JEPA.",
+          "authors": [
+            "Yao Zhang",
+            "Bin Yu",
+            "Shijie Lian",
+            "Haishan Liu",
+            "Changti Wu",
+            "Yu Wu",
+            "Kai Chen"
+          ],
+          "published": "2026-11-19T11:09:58Z",
+          "updated": "2026-11-19T11:09:58Z",
+          "url": "https://arxiv.org/abs/2611.25927",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261118T204419Z",
       "createdAt": "2026-11-18T20:44:19.282221+00:00",
