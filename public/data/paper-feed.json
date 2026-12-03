@@ -1,10 +1,131 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-02T03:10:00.592205+00:00",
-  "lastSuccess": "2026-11-28T20:22:30.561398+00:00",
-  "status": "error",
-  "message": "最近一次采集未完成，保留上次成功结果，稍后重试。",
+  "lastAttempt": "2026-12-03T07:54:49.961000+00:00",
+  "lastSuccess": "2026-12-03T07:54:49.961000+00:00",
+  "status": "ok",
+  "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261203T075449Z",
+      "createdAt": "2026-12-03T07:54:49.961000+00:00",
+      "coverage": [
+        "VLM",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2611.41270",
+          "version": 1,
+          "title": "WMem: Learning to Remember by Modeling Memory Dynamics with World Models",
+          "summary": "Large language model (LLM) agents require persistent memory for extended interactions, yet existing memory-update methods struggle to preserve useful information reliably. Heuristic strategies may discard valuable memories, while learning-based approaches discover update policies through trial-and-error feedback. Even successful policies can mistakenly remove important information during individual updates, with such errors going unnoticed when the discarded memories happen not to be needed for downstream answers. Without assessing memory changes at each update, methods struggle to provide fine-grained feedback for reliable memory evolution. To address these challenges, we introduce WMem, a framework that learns memory-update policies through world modeling and step-level predictive feedback. WMem comprises three complementary components: World Modeling for Memory Dynamics, Step-Level Predictive Feedback, and Memory Damage Check. The Memory World Model shares parameters with the policy and predicts whether information will be preserved, revised, or absent after the next update, using supervision from observed trajectories. Step-Level Predictive Feedback leverages prediction accuracy to guide the policy toward more appropriate update decisions for individual memory units, weighting guideline scores by the likelihood of observed memory dynamics. Memory Damage Check assesses changes against dialogue evidence and penalizes unsupported revisions, unjustified omissions, and loss of contextual conditions. Experiments on PersonaMem, PrefEval, and PersonaBench demonstrate substantial overall improvements over strong baselines across extended interaction histories and noisy contexts.",
+          "authors": [
+            "Huizu Lin",
+            "Tao Huang",
+            "Peixi Wu",
+            "Chengkai Huang",
+            "Zijie Liu",
+            "Xiangyu Yu",
+            "Jitong Song",
+            "Yansong Peng",
+            "Hebei Li",
+            "Lina Yao",
+            "Xiaoyan Sun"
+          ],
+          "published": "2026-11-30T14:24:46Z",
+          "updated": "2026-11-30T14:24:46Z",
+          "url": "https://arxiv.org/abs/2611.41270",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2611.40705",
+          "version": 1,
+          "title": "VLA$^3$: Towards Native Spatial Super-Sensing in Vision Language Action Model",
+          "summary": "Built upon remarkable advances in large language models (LLM) and vision-language models (VLM), vision-language-action (VLA) models have emerged as a central research paradigm, inheriting extensive visual-language knowledge to enhance robotic generalization. However, their reliance on pure 2D data inherently constrains spatial reasoning for the 3D physical world, leading to insufficient spatial understanding that hinders dexterous fine-grained manipulation in complex environments. Existing solutions (using raw 3D data, auxiliary geometric models, or text-based 3D reasoning data) remain constrained by data scarcity, architectural and feature misalignment, or limited transfer to real-world interaction. In this work, we present VLA$^3$, a minimally invasive VLA model that achieves native spatial supersensing. Departing from intricate architectural engineering with dedicated designs, we unlock the inherent geometric potential of a standard mixture-of-transformer VLA backbone via lightweight extensions: an understanding expert for unified multimodal perception and geometric reasoning, and an action expert for continuous robot manipulation. The model is jointly optimized under a unified single-stage multi-task paradigm with three complementary objectives: multimodal semantic understanding, metric-space dense geometric reconstruction, and continuous robotic action generation. Comprehensive experiments across three core dimensions validate the effectiveness of VLA$^3$: it obtains competitive dense reconstruction results compared to specialized geometric models, and delivers notable improvements in real-robot manipulation success rates over VLA baselines, while retaining strong general multimodal reasoning capabilities.",
+          "authors": [
+            "Ziyang Liu",
+            "Jamie Tang",
+            "Yongyao Jiang",
+            "Tian Lan",
+            "Hongbin Xu",
+            "Yanzhao Yu",
+            "Sheng Chen",
+            "Peiyu He",
+            "Xue Xu",
+            "Yuanfei Luo",
+            "Xueqian Wang",
+            "Yangang Zhang",
+            "Hang Li"
+          ],
+          "published": "2026-11-30T08:51:56Z",
+          "updated": "2026-11-30T08:51:56Z",
+          "url": "https://arxiv.org/abs/2611.40705",
+          "topics": [
+            "VLM"
+          ],
+          "primaryTopic": "VLM",
+          "related": false,
+          "reason": "主题匹配：vision-language"
+        },
+        {
+          "id": "2611.41827",
+          "version": 1,
+          "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+          "summary": "World models support decision-making by predicting the consequences of actions. In sequential action-then-observation generation, however, the action remains fixed as its imagined outcome unfolds, preventing emerging visual evidence from revising that decision. To address this, we introduce the Reciprocal World Model (RecWM), which enables planning and imagination to refine each other within a rollout step. RecWM jointly generates reasoning, actions, and observations through masked discrete diffusion. To support reciprocal refinement, two-stage training first develops action-conditioned observation prediction and action inference from visual context, then learns joint generation. At inference, Reciprocal Decoding (RecD) brings these capabilities together to reassess committed actions and visual tokens under modified masks, selectively re-masking unsupported predictions for regeneration. Experiments on instruction-guided world modeling across grid-based gaming and egocentric navigation show improvements in planning, visual prediction, action-observation consistency, and reasoning grounding. Adding reciprocal checks to joint decoding raises average planning success from 70.9% to 79.1% and reduces final-frame DreamSim from 0.155 to 0.130. A paired step-level analysis further shows that triggered revisions yield a net improvement in action-observation consistency.",
+          "authors": [
+            "Yifei Dong",
+            "Fengyi Wu",
+            "Yetong Sha",
+            "Lingdong Kong",
+            "Wei Chow",
+            "Qi Dai",
+            "Jiachen Li",
+            "Karen Leung",
+            "Zhi-Qi Cheng"
+          ],
+          "published": "2026-11-30T18:30:56Z",
+          "updated": "2026-11-30T18:30:56Z",
+          "url": "https://arxiv.org/abs/2611.41827",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2611.41903",
+          "version": 1,
+          "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+          "summary": "Anticipating how actions and cameras reshape the observed world is central to embodied intelligence. Joint embodied 4D world models achieve this by predicting future appearance and 3D geometry, serving as learned simulators for policy training and data generation. Video diffusion Transformers have become the mainstream backbone for such models, but face two challenges in robotics. First, joint appearance-geometry generation increases both parameters and latency with depth, making deployment on robots costly. Second, generalized camera-action control remains challenging, as actions and cameras are heterogeneous modalities lacking unified alignment. We present LoopCA, a looped dual-stream diffusion Transformer for efficient and accurate 4D world modeling under generalized camera-action control. LoopCA jointly generates RGB videos and pointmaps through dual streams that share a backbone, using stop-gradient laterals to pass RGB context to geometry. A looped core with logical-depth-specific conditioning and multi-exit supervision reduces backbone parameters and enables adjustable inference depth for lower latency. We render camera parameters and robot motion onto a shared pixel grid as per-pixel Plücker ray fields and Rendering-Aligned Action Fields (RAAFs), aligning camera and action conditions. On a camera-diverse RoboTwin benchmark, LoopCA achieves 27.91 dB PSNR and 3.67 cm 3D point error while reducing parameters by 35.7% relative to the non-looped baseline. Furthermore, two-loop inference reduces latency by 25.7% with only a 0.15 dB PSNR drop, and augmenting policies with LoopCA-generated views raises manipulation success by 61.8 percentage points. These results establish LoopCA as an efficient, accurate, and controllable 4D world model for robotics.",
+          "authors": [
+            "Shu Han",
+            "Bohan Li",
+            "Shuaiwei Wang",
+            "Gen Li",
+            "Hangyu Li",
+            "Yu Dong",
+            "Ji Wu",
+            "Hao Zhao",
+            "Xiaopeng Li"
+          ],
+          "published": "2026-11-30T18:59:29Z",
+          "updated": "2026-11-30T18:59:29Z",
+          "url": "https://arxiv.org/abs/2611.41903",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261128T202230Z",
       "createdAt": "2026-11-28T20:22:30.561398+00:00",
