@@ -1,10 +1,124 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-03T07:54:49.961000+00:00",
-  "lastSuccess": "2026-12-03T07:54:49.961000+00:00",
+  "lastAttempt": "2026-12-06T20:44:36.428045+00:00",
+  "lastSuccess": "2026-12-06T20:44:36.428045+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261206T204436Z",
+      "createdAt": "2026-12-06T20:44:36.428045+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.03019",
+          "version": 1,
+          "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+          "summary": "Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation. A human is one embodiment among many. If observations, actions, and contact share one representation across bodies, human interactions alone could post-train a pretrained video model that transfers directly to diverse robot embodiments. We introduce RobotZero, a world model built on a pretrained video diffusion backbone. After post-training only on human egocentric interactions, RobotZero predicts action consequences and contact for grippers and dexterous hands, including humanoid platforms, without robot-specific parameter updates. Its embodiment-agnostic, dense action--contact representation has two parts. Visual Geometry Action (VGA) describes body motion through dense surface normals in the observing camera's frame, while Visual Contact Field (VCF) represents contact in the same camera frame without fixed finger or joint indexing. Given historical RGB, VGA, and the camera trajectory, RobotZero jointly predicts future RGB and contact. It reads VCF directly from video-token features, without additional contact tokens or historical contact input. Across five robot embodiments, RobotZero ranks first on 18 of 20 dataset--metric pairs for video fidelity and action following against recent world models. It also outperforms the respective state-of-the-art contact prediction methods on human and robot videos. VLM-based ranking of predicted candidate rollouts can further improve the success rate of offline rollout selection.",
+          "authors": [
+            "Jiayi Wu",
+            "Hadi Alzayer",
+            "Botao He",
+            "Zihao He",
+            "Cornelia Fermuller",
+            "Jia-Bin Huang",
+            "Furong Huang",
+            "Ruoshi Liu",
+            "Yiannis Aloimonos"
+          ],
+          "published": "2026-12-02T02:38:17Z",
+          "updated": "2026-12-02T02:38:17Z",
+          "url": "https://arxiv.org/abs/2612.03019",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.02084",
+          "version": 1,
+          "title": "Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+          "summary": "Assistants for everyday life and scientific work must engage with users in real time while carrying out tasks that can take substantially longer than a conversational response. We present Sage-Interaction, an interaction omni-model that combines full-duplex communication with agentic task delegation through asynchronous background execution. To train Sage-Interaction, we develop a role-playing multi-agent system that generates interaction data from real-world scenarios, such as travel planning and scientific calculation. We further introduce an asymmetric objective for audio-video supervision to account for denser audio signals and sparser video signals. At inference time, a real-time frontend delegates longer-running tasks to a backend while continuing to interact with the user; the frontend then incorporates returned results into the ongoing conversation. Across full-duplex audio evaluations, Sage-Interaction achieves state-of-the-art performance on FD-Bench V1.5 with an aggregate score of 80.73 and a turn-taking latency of 1.29 seconds. It also achieves strong performance on streaming video understanding, leading open-source video models. On agentic tasks, it achieves state-of-the-art delegation F1 on Daily Delegation, with a time-to-speech latency of 1.02 seconds.",
+          "authors": [
+            "Luxin Xu",
+            "Zhiqiu Zhang",
+            "Song Dai",
+            "Futing Wang",
+            "Yingpeng Ma",
+            "Yun Luo",
+            "Yansong Shi",
+            "Haodi Lei",
+            "Changlian Ma",
+            "Yuhan Zhu",
+            "Xuyang Hu",
+            "Yang Yang",
+            "Qi Zhang",
+            "Yafu Li",
+            "Tong Zhu",
+            "Limin Wang",
+            "Yu Cheng"
+          ],
+          "published": "2026-12-01T15:48:20Z",
+          "updated": "2026-12-01T15:48:20Z",
+          "url": "https://arxiv.org/abs/2612.02084",
+          "topics": [
+            "AI Agent",
+            "VLM"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：agentic"
+        },
+        {
+          "id": "2612.04926",
+          "version": 1,
+          "title": "GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance",
+          "summary": "Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose GRIPWorld, an interaction-aware robot world model with single-pass geometric guidance. An action-conditioned depth-prediction branch learns future scene structure and provides intermediate features in a single forward pass per prediction window, guiding RGB denoising without sampling a complete future-depth sequence. Targeted interaction-region supervision further shapes these conditioning features to retain manipulation-relevant local information. Experiments demonstrate improved visual fidelity, spatial consistency, and local interaction quality in predicted robot videos. Real-world experiments further demonstrate the model's utility for policy evaluation and policy improvement through synthetic data augmentation.",
+          "authors": [
+            "Bin Han",
+            "Zhexin Zhang",
+            "Zhixin Wu",
+            "Yangyang Xu",
+            "Jun Yu"
+          ],
+          "published": "2026-12-03T03:53:40Z",
+          "updated": "2026-12-03T03:53:40Z",
+          "url": "https://arxiv.org/abs/2612.04926",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2611.40497",
+          "version": 1,
+          "title": "Slow-Feature Goal Scoring for Planning and Steering Manipulation Policies with World Models",
+          "summary": "End-to-end trained World models (WMs) with isotropic Gaussian regularisation yield latents effective for decoding scene-centric features but not for goal-planning, limiting the effectiveness of latent predictive control (MPC) for robotic manipulation. We show that latent distance is more useful for planning once projected into the slow latent space using a deterministic, label-free function. This post-training projection of latents improves MPC and allows test-time world model steering (WMS) of manipulation policies, which raises success by 7.2 percentage points across 15 policy-task pairs across two end-to-end WMs, improving 14 and degrading none. The same WMS method on raw latents gains 1.3 points and regresses 3 of 15 cells. On an equivalent frozen DINO-WM, WMS loses 6.8 and 8.5 percentage points on raw and slow latents, respectively.",
+          "authors": [
+            "Linh-Co Bui",
+            "George Pippos",
+            "Feras Dayoub"
+          ],
+          "published": "2026-11-30T05:42:05Z",
+          "updated": "2026-11-30T05:42:05Z",
+          "url": "https://arxiv.org/abs/2611.40497",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261203T075449Z",
       "createdAt": "2026-12-03T07:54:49.961000+00:00",
