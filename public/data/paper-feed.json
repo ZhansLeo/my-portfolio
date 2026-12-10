@@ -1,10 +1,109 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-06T20:44:36.428045+00:00",
-  "lastSuccess": "2026-12-06T20:44:36.428045+00:00",
+  "lastAttempt": "2026-12-10T03:23:08.105664+00:00",
+  "lastSuccess": "2026-12-10T03:23:08.105664+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261210T032308Z",
+      "createdAt": "2026-12-10T03:23:08.105664+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.10899",
+          "version": 1,
+          "title": "Mathes: Multi-Agent Tool Harness Framework with Evolving Strategies for Agentic Single-view 3D Reconstruction",
+          "summary": "Coding agents have demonstrated strong 3D generation capabilities, yet accurate single-view 3D scene reconstruction remains a challenge. Their reconstruction decisions primarily rely on 2D observations, leading to frequent spatial inconsistency, missing details, and physical implausibility. Specialized 3D modules can help bridge this 2D-3D gap. However, existing methods often confine coding agents to limited stages of predefined 3D pipelines, severely limiting agents' capability. To address these limitations, we propose Mathes, a multi-agent harness framework that enables coding agents to flexibly orchestrate 3D modules and improve their use through experience. Specifically, 3D subagents autonomously orchestrate standardized 3D tool bricks into executable pipelines, review their results, and return reliable 3D evidence to the main agent, reducing tool orchestration overhead. Meanwhile, we design an evolving advisor to abstract past reconstruction issues and repair outcomes into reusable strategies, guiding agents to prioritize promising repairs. Extensive experiments on Mathes-Bench demonstrate that Mathes outperforms GPT-6 Astra across multiple metrics and generalizes across foundation models and consistently outperforms different coding harnesses.",
+          "authors": [
+            "Cheng Wan",
+            "Yongsen Mao",
+            "Zhiyang Dou",
+            "Haiping Wang",
+            "Yiheng Zhang",
+            "Guanghui Ma",
+            "Minhua Xu",
+            "Yuanzhi Gan",
+            "Yuan Liu",
+            "Wenping Wang"
+          ],
+          "published": "2026-12-07T11:59:22Z",
+          "updated": "2026-12-07T11:59:22Z",
+          "url": "https://arxiv.org/abs/2612.10899",
+          "topics": [
+            "AI Agent"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：agentic"
+        },
+        {
+          "id": "2612.11606",
+          "version": 1,
+          "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+          "summary": "JEPA world models plan well from pixels at the short horizon of their benchmarks. We reproduce Hamiltonian JEPA and find its success on PushT drops from 92% to 31% and 17% (500 test episodes) when the goal is moved from 25 to 50 and 75 environment steps away. The simulator reveals two failures. With the standard short horizon, the planner makes little progress toward a distant goal, even with the true simulator as its model; with a horizon long enough to reach the goal, prediction errors grow quickly and the planner exploits them. In our tests, planning further ahead, searching beyond the default budget and averaging trained models do not help at long horizons. We therefore plan over a graph of offline data and let the world model plan only short hops toward its waypoints. The latent decides which states are linked, but paths cost one per recorded transition and two per neighbour edge: summed latent distances make far goals look close where the latent saturates (TwoRoom) and favour routes that keep switching episodes (PushT). Without additional training, the planner raises HamJEPA's success on 200 paired episodes at 50 steps from 29% to 70% and at 75 steps from 15% to 63% (three seeds), within one point of direct planning in the standard setting. It also improves TwoRoom and transfers with the same settings to LeWM and Sub-JEPA.",
+          "authors": [
+            "Tal Oved",
+            "Lior Wolf"
+          ],
+          "published": "2026-12-07T18:11:55Z",
+          "updated": "2026-12-07T18:11:55Z",
+          "url": "https://arxiv.org/abs/2612.11606",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.11970",
+          "version": 1,
+          "title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+          "summary": "A contact world model can predict each action's outcomes and still give a touch too much weight when forecasting an untried action. SWAP (Shared World, Alternate Patch) tests that update using one observed touch and two replays of the same target action. Sharing or redrawing the local friction field at fixed bulk mechanics isolates local evidence while preserving action marginals. The paired score measures squared update error relative to its oracle. Lean verifies the population target and relates the score gap to fit variance and commitment regret. On registered ManiSkill holdouts, state and frozen V-JEPA~2.1 readouts detected local evidence and overstated its size. On fresh groups the factorized model still overshot, and adding the paired loss gave no clear improvement. Fitting the observation likelihood and gating the update by geometry each reduced update size and improved matched scores against their respective controls on all fresh splits. Recovery on the short-field shift remained poor. In live control, using the touch improved reward at fixed probe cost. Carrying beliefs helped with a simulator-supervised mechanics prior, while the joint model's learned bulk belief barely changed across contacts. These results show why contact world models need separate tests of update calibration and persistent beliefs.",
+          "authors": [
+            "Biswa Sengupta",
+            "Jinhua Wang"
+          ],
+          "published": "2026-12-07T19:26:06Z",
+          "updated": "2026-12-07T19:26:06Z",
+          "url": "https://arxiv.org/abs/2612.11970",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.13011",
+          "version": 1,
+          "title": "MoBridge: Learning Transferable Latent Actions for Cross-Embodiment World Modeling",
+          "summary": "Transferring manipulation motion between human hands and robot arms requires preserving movement while adapting its appearance and articulation to a new scene and embodiment. Latent actions offer a unified interface, but video self-reconstruction alone can entangle body motion with source appearance, object dynamics, and camera changes. We present a latent-action world model that uses a pretrained video model directly as its decoder and jointly learns the latent interface through video, action, and camera-trajectory reconstruction. A Mixture-of-Transformers combines grouped latents, dual-mask feature conditioning, and restricted attention to separate body-motion and camera-conditioning paths from target-image appearance conditioning. A target-conditioned latent expert interprets source motion using the target's initial image, state, and embodiment. To train this recombination beyond self-reconstruction, cross-pair supervision preserves source tool-center-point (TCP) motion under target initial conditions while supervising target-specific gripper opening or hand articulation. These derived action targets require no recorded cross-embodiment video pairs; video and camera losses remain self-reconstruction objectives. The resulting interface supports composing source body motion, camera motion, and target appearance for cross-scene and cross-embodiment video generation.",
+          "authors": [
+            "Henglei Lv",
+            "Bailin Deng",
+            "Xiaoqiang Liu",
+            "Yan Zhou",
+            "Pengfei Wan",
+            "Lin Gao"
+          ],
+          "published": "2026-12-08T11:51:03Z",
+          "updated": "2026-12-08T11:51:03Z",
+          "url": "https://arxiv.org/abs/2612.13011",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261206T204436Z",
       "createdAt": "2026-12-06T20:44:36.428045+00:00",
