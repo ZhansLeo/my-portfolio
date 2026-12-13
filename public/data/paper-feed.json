@@ -1,10 +1,109 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-10T03:23:08.105664+00:00",
-  "lastSuccess": "2026-12-10T03:23:08.105664+00:00",
+  "lastAttempt": "2026-12-13T04:43:00.929072+00:00",
+  "lastSuccess": "2026-12-13T04:43:00.929072+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261213T044300Z",
+      "createdAt": "2026-12-13T04:43:00.929072+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.16244",
+          "version": 1,
+          "title": "Learning Latent Skills for Hierarchical World Models",
+          "summary": "Skills provide reusable behavioral templates that humans draw on to guide their behavior while adapting their movements to different contexts. Learning such skills from videos without action labels remains challenging because latent actions capture local visual transitions, while task instructions describe goals over longer time horizons. Existing approaches often require action labels or learn skills without jointly grounding them in language and action dynamics. We introduce a latent skill model that aligns a bottom-up encoder of video-derived latent action sequences with a top-down policy conditioned on instructions. This alignment jointly learns instruction-aligned latent skills and variable-length segmentation. We integrate the learned policy with a latent action world model to build $\\textbf{WISH}$, a hierarchical $\\textbf{W}$orld model with $\\textbf{I}$nstruction-aligned latent $\\textbf{S}$kills for $\\textbf{H}$ierarchical generation of videos through instructions, skills, and latent actions. Experiments on human and robot manipulation datasets show that $\\textbf{WISH}$ enables skill-controlled and language-conditioned generation, improves human-to-robot video transfer, and yields stronger downstream policies on held-out datasets. These results suggest that latent skills bridge language and detailed dynamics, enabling temporally extended, transferable control of world-model generation.",
+          "authors": [
+            "Muyang Lyu",
+            "Tianqiu Zhang",
+            "Fang Fang",
+            "Si Wu"
+          ],
+          "published": "2026-12-10T07:06:31Z",
+          "updated": "2026-12-10T07:06:31Z",
+          "url": "https://arxiv.org/abs/2612.16244",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.16198",
+          "version": 1,
+          "title": "Understanding Business Values and Challenges to Design an Innovative Agentic AI Solution in FinTech Data Governance",
+          "summary": "The shift from reactive Generative AI models to autonomous Agentic AI offers a fundamental change in Information Systems practice. This is also adopted in high-stakes Financial Risk Compliance operations that face significant sociotechnical and algorithmic vulnerabilities. Current FinTech workflows and isolated single-agent models struggle to handle the strong emergence and generative novelty in multi-agent ecosystems, leading to a notable attribution gap regarding legal liability and epistemic authority. Using an enhanced Design Science Research approach this study designs a new adaptive tri-agent agentic AI artefact featuring unique complexity-based routing model that stochastically switches internal capabilities between specialized agents, managed by a Multi-Agent Reinforcement Learning. Empirical results from automated evaluations and industry workshops show the artefact achieves a 96% reduction in computational inference costs compared to monolithic models (a result first reported in Sheikh & Miah, 2026). The study also addresses technostress by formalizing a deliberate redesign of the human-AI configuration through agent-specific Key Performance Indicators and Standard Operating Procedures. The artefact is TRIAG (Tri-Reinforced Infused Generative Agents); this paper extends it with complexity-based routing and derives design requirements, principles and features from it.",
+          "authors": [
+            "Rafsun Sheikh",
+            "Shah J Miah"
+          ],
+          "published": "2026-12-10T06:17:03Z",
+          "updated": "2026-12-10T06:17:03Z",
+          "url": "https://arxiv.org/abs/2612.16198",
+          "topics": [
+            "AI Agent"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：agentic"
+        },
+        {
+          "id": "2612.17071",
+          "version": 1,
+          "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+          "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
+          "authors": [
+            "Tianyi Yang",
+            "Chenjin Wang",
+            "Zexuan Wen",
+            "Tiangang Luo",
+            "Tianle Chen",
+            "Zihan Zhou",
+            "Jun Gao",
+            "Wenzheng Chen"
+          ],
+          "published": "2026-12-10T16:48:38Z",
+          "updated": "2026-12-10T16:48:38Z",
+          "url": "https://arxiv.org/abs/2612.17071",
+          "topics": [
+            "World Models",
+            "AI Agent"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.17126",
+          "version": 1,
+          "title": "Boosting Driving World Models with LiDAR Supervision",
+          "summary": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
+          "authors": [
+            "Stéphane Eilles-Chan Way",
+            "Nicolas Sereyjol-Garros",
+            "Renaud Marlet",
+            "Nermin Samet",
+            "Victor Besnier"
+          ],
+          "published": "2026-12-10T17:10:44Z",
+          "updated": "2026-12-10T17:10:44Z",
+          "url": "https://arxiv.org/abs/2612.17126",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261210T032308Z",
       "createdAt": "2026-12-10T03:23:08.105664+00:00",
