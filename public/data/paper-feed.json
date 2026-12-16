@@ -1,10 +1,114 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-13T04:43:00.929072+00:00",
-  "lastSuccess": "2026-12-13T04:43:00.929072+00:00",
+  "lastAttempt": "2026-12-16T08:43:29.575295+00:00",
+  "lastSuccess": "2026-12-16T08:43:29.575295+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261216T084329Z",
+      "createdAt": "2026-12-16T08:43:29.575295+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.21326",
+          "version": 1,
+          "title": "From Pixels to Structure: Compact State-Space Memory for Video World Models",
+          "summary": "Video world models predicting agent views should have effective memory of the space. Past image views offer abundant visual evidence for the world but each capturing only a partial view, requiring the world model to extract the underlying shared environment: its layout, appearance, and geometry: these are naturally compacted. However, existing DiT-based world models might be limited by transformer algorithm capacity, with no prior designed for such compact nature. A question comes: can these models be augmented with light and compressed representations that offer extracted and useful information about the environment? We introduce state-space memory to learn such an accumulated representation implicitly and use it to condition a diffusion world model alongside visual context. Context frames provide detailed visual evidence, while state-space memory learns to represent the underlying environment structure shared across views. We evaluate our approach across video world modeling settings and observe improved generation quality. These findings point toward video world models that learn to remember the shared world behind their observations, motivating memory representations grounded in the underlying structure of visual experience.",
+          "authors": [
+            "Qinwei Ma",
+            "Meiqi Gu",
+            "Jingzhe Shi",
+            "Yinqi Lai",
+            "Hazel Yim-Hei Chan",
+            "Alex Lamb"
+          ],
+          "published": "2026-12-14T01:52:23Z",
+          "updated": "2026-12-14T01:52:23Z",
+          "url": "https://arxiv.org/abs/2612.21326",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.21446",
+          "version": 1,
+          "title": "Agentic-DocVQA: From Tool Use to Reliable and Evidence-Grounded DocVQA",
+          "summary": "Document Visual Question Answering (DocVQA) requires multimodal large language models (MLLMs) to locate and reason over information distributed across document pages and heterogeneous visual elements, including text, tables, charts, and figures. Despite recent advances, complex DocVQA requires more than direct image interpretation: agents must identify relevant pages and regions, select tools to extract and process evidence, preserve the provenance of intermediate observations, and control execution before answering. We introduce \\textbf{Agentic-DocVQA}, a training-free, single-agent framework that organizes tool-augmented document understanding through four complementary mechanisms: \\textbf{Explore}, which enables hierarchical document exploration and model-driven page selection; \\textbf{Orchestrate}, which coordinates heterogeneous tools according to question requirements; \\textbf{Ground}, which maintains a source-linked evidence ledger and supports evidence-answer consistency checking; and \\textbf{Control}, which regulates execution through tool-call validation, duplicate suppression, budget management, and answer finalization. Together, these mechanisms establish a structured execution process without requiring additional specialized agents or model training. Experiments across three MLLMs and five DocVQA benchmarks show that Agentic-DocVQA consistently outperforms direct-answer baselines, achieving an average improvement of 5.0\\% across all 15 model-benchmark combinations. These results demonstrate the effectiveness of systematically organizing agent execution for DocVQA.",
+          "authors": [
+            "Hiuyi Cheng",
+            "Xudong Xie",
+            "Teng Yihua",
+            "Nuo Xu",
+            "Jihao Wu",
+            "Dandan Tu",
+            "Lianwen Jin",
+            "Minghui Liao"
+          ],
+          "published": "2026-12-14T04:04:02Z",
+          "updated": "2026-12-14T04:04:02Z",
+          "url": "https://arxiv.org/abs/2612.21446",
+          "topics": [
+            "AI Agent",
+            "VLM"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：tool use"
+        },
+        {
+          "id": "2612.20739",
+          "version": 1,
+          "title": "EvolveWM: Sustaining Continuous World State Evolution in World Models",
+          "summary": "Generative world models should sustain continuous world state evolution even when the world is unobserved. However, existing video world models often produce stalled or inconsistent states after observation interruptions. We propose EvolveWM, a world model that separates explicit world state evolution from visual appearance generation to address this problem. EvolveWM identifies relevant entities, state variables, and evolution rules from the initial scene and task conditions, then implements them as an executable world program that advances states with world time independently of visibility. A state-to-appearance bridge converts evolved states into proxy conditions for a frozen video generator. A dual-level verifier checks state progression in program execution and generated observations, providing feedback to refine the program and caption. Experiments demonstrate EvolveWM's improved state evolution during observation interruptions and consistent gains across multiple frozen video backbones without architectural modifications.",
+          "authors": [
+            "Junjie Yang",
+            "Yixuan Ding",
+            "Ruijie Quan",
+            "Yi Yang"
+          ],
+          "published": "2026-12-13T13:11:38Z",
+          "updated": "2026-12-13T13:11:38Z",
+          "url": "https://arxiv.org/abs/2612.20739",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.20875",
+          "version": 1,
+          "title": "Fast World Models Without Losing Sight of Objects",
+          "summary": "Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits arise at separate stages that require different inductive biases. Perception on continuous images needs local spatial precision and multi-scale detail to separate objects from occluders, whereas dynamics and planning over unordered objects benefit from relational attention over compact states. We introduce StreamST-WM, an object-centric world model built around this separation. A feature-pyramid tokenizer follows each object as a pixel-aligned tube and summarizes it into a compact appearance-and-geometry token; a factorized predictor forecasts the whole planning horizon in one pass and matches slots directly on the GPU. Trained offline with simulator masks or prompt-free SAM 2 pseudo-masks, the model runs from raw RGB video alone at test time. Across occluded 2D manipulation, 3D multi-object rollouts, and complex video discovery on a consumer GPU, StreamST-WM plans roughly 30 times faster than a slot-based JEPA baseline and improves closed-loop occluded control over mask-free and same-supervision baselines. Single-factor controls confirm that compact tokens and single-pass prediction drive the speed, while the pyramid tokenizer cuts occluded pose error sixfold and makes the model nine times smaller than a matched ViT control.",
+          "authors": [
+            "Xingdong Li",
+            "Junyu Chen",
+            "Jiaxiang Zhou",
+            "Fangming Zhao",
+            "Xiaofei Yue",
+            "Ziming Zhao"
+          ],
+          "published": "2026-12-13T15:32:32Z",
+          "updated": "2026-12-13T15:32:32Z",
+          "url": "https://arxiv.org/abs/2612.20875",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261213T044300Z",
       "createdAt": "2026-12-13T04:43:00.929072+00:00",
@@ -55,7 +159,7 @@
         },
         {
           "id": "2612.17071",
-          "version": 1,
+          "version": 2,
           "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
           "summary": "Controllable video generation synthesizes high-fidelity driving views, offering a promising foundation for interactive driving simulation. However, traffic events and participant behavior remain encoded in externally supplied layouts and trajectories rather than generated autonomously as the world evolves. We introduce DriveVerse, an agentic driving world model that autonomously constructs safety-critical scenarios and supports closed-loop interaction with driving policies. Built around a shared harness, DriveVerse integrates VLM-based subagents, a traffic execution layer, and a controllable multi-view video generator. Its inner interaction loop couples event composition, online actor control, state updates, and multi-view synthesis, while its outer refinement loop uses reference-grounded solvability assessment and experience memory to guide scenario construction. Using this framework, we construct the DriveVerse Benchmark of 90 Waymo-grounded scenarios featuring compound traffic conflicts, each supported by a successful reference rollout. Across 720 closed-loop rollouts, eight driving-policy configurations achieve success rates of only 20--50%, exposing substantial capability gaps. Further experiments validate targeted online actor control, reference-policy competence, and experience-guided scenario refinement. Our pipeline and benchmark will be publicly released.",
           "authors": [
@@ -69,7 +173,7 @@
             "Wenzheng Chen"
           ],
           "published": "2026-12-10T16:48:38Z",
-          "updated": "2026-12-10T16:48:38Z",
+          "updated": "2026-12-13T12:41:01Z",
           "url": "https://arxiv.org/abs/2612.17071",
           "topics": [
             "World Models",
@@ -81,8 +185,8 @@
         },
         {
           "id": "2612.17126",
-          "version": 1,
-          "title": "Boosting Driving World Models with LiDAR Supervision",
+          "version": 2,
+          "title": "JoLI: Boosting Driving World Models with LiDAR Supervision",
           "summary": "Driving world models have made significant progress in generating realistic future frames conditioned on ego vehicle actions. Effective approaches rely on image-derived geometric supervision, however, overlook accurate $360^\\circ$ LiDAR measurements available in many autonomous driving settings. We introduce JoLI, to the best of our knowledge, the first open driving world model that jointly generates RGB videos and LiDAR range images. Our dual-stream architecture uses ray-based cross-modal attention to leverage LiDAR measurements for improved video generation, without requiring LiDAR observations at inference. We further propose trajectory-aligned AdaLN with raxel-based conditioning for spatially explicit motion guidance and a ray-local coordinate system for cross-modal geometric alignment. Extensive experiments show state-of-the-art video quality and trajectory adherence on nuScenes, achieving an FVD of 59 and reducing mean ADE by 43% compared with the strongest competing baseline. Our method also demonstrates strong zero-shot generalization across driving datasets, and competitive LiDAR generation. Code is available at https://github.com/stephecw/JoLI.",
           "authors": [
             "Stéphane Eilles-Chan Way",
@@ -92,7 +196,7 @@
             "Victor Besnier"
           ],
           "published": "2026-12-10T17:10:44Z",
-          "updated": "2026-12-10T17:10:44Z",
+          "updated": "2026-12-14T12:17:28Z",
           "url": "https://arxiv.org/abs/2612.17126",
           "topics": [
             "World Models"
