@@ -1,10 +1,118 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-22T14:24:55.640279+00:00",
-  "lastSuccess": "2026-12-22T14:24:55.640279+00:00",
+  "lastAttempt": "2026-12-25T18:52:52.581360+00:00",
+  "lastSuccess": "2026-12-25T18:52:52.581360+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261225T185252Z",
+      "createdAt": "2026-12-25T18:52:52.581360+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.40834",
+          "version": 1,
+          "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+          "summary": "World models are rapidly emerging as a foundation for embodied intelligence, enabling candidate robot behaviors to be simulated and evaluated. However, perceptually realistic prediction do not guarantee physically fidelity: current models frequently hallucinate contact dynamics, object state transitions, and task execution boundaries. Existing methods provide limited supervision of how real dynamics evolve and insufficiently constrain physical consistency. Therefore, we present WorldPACE, a post-training framework for reliable world models to align future prediction with consistent and physically feasible dynamics. Specifically, to ensure effective enhancement on physical consistency, WorldPACE perform value-guided calibration, which steers a frozen policy toward different interactions to calibrate corresponding physical outcomes. Furthermore, we train the world model via aligned self-forcing to eliminate prediction bias, while grounded feature alignment anchors spatial structure and movement to real observations. By coupling guided physical experiences with grounded self-forcing training, WorldPACE preserves physical fidelity across long-horizon predictions effectively. Evaluations on WorldArena 2.0 and real-world manipulation scenarios demonstrate superior physical and perceptual prediction quality, achieving a 38% higher score overall and 50% in out-of-distribution settings.",
+          "authors": [
+            "Yuquan Xue",
+            "Chuanrui Zhang",
+            "Zhiliang Zhu",
+            "Zhirui Fang",
+            "Jinwei Liu",
+            "Baorui Ma",
+            "Ziwei Wang"
+          ],
+          "published": "2026-12-24T11:44:31Z",
+          "updated": "2026-12-24T11:44:31Z",
+          "url": "https://arxiv.org/abs/2612.40834",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.37911",
+          "version": 1,
+          "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+          "summary": "Corporate bond pricing is challenging due to wide variations in bond liquidity and high sensitivity to market volatility. We introduce a multi-agent LLM pipeline, SHARP, that adapts to a bond's liquidity and the prevailing market volatility in two ways: spatially, it routes through a hierarchy of pricing agents which look at trades from bonds in progressively broader cohorts, stopping when an agent's elicited confidence crosses a threshold; temporally, each agent selects its lookback window and time-decay profile based on trade density and market conditions. Each SHARP agent has the following features: a structured chain-of-thought (CoT) schema that forces it to declare numerical intermediates before committing to a final prediction, joint yield-spread predictions that provide a complementary reasoning signal, and inputs of past prediction errors that are used for online calibration. We evaluate SHARP on TRACE corporate bond trades from February to May 2026---all beyond the training cutoffs of LLMs that we use. SHARP generally outperforms LightGBM, Chronos-2, a single-agent CoT-LLM, and Last Trade across liquidity tiers and market regimes. Relative to Chronos-2 and the same-backbone CoT-LLM, the largest improvements occur for the least-liquid bonds; relative to LightGBM, the improvement is larger in the volatile period; and relative to Last Trade, SHARP has higher prediction coverage, especially for the least-liquid bonds. In addition to improved predictive accuracy and coverage, SHARP produces a trace of structured evidence, intermediate calculations, adjustments, and rationales underlying each prediction, enabling systematic analysis of the pricing process.",
+          "authors": [
+            "Ni Ma",
+            "Chen-Tse Tsai",
+            "Yeu-Chern Harn",
+            "Chirag Gupta",
+            "Prabhanjan Kambadur",
+            "Ioana Baldini",
+            "David Rosenberg",
+            "Camilo Ortiz"
+          ],
+          "published": "2026-12-22T20:48:27Z",
+          "updated": "2026-12-22T20:48:27Z",
+          "url": "https://arxiv.org/abs/2612.37911",
+          "topics": [
+            "AI Agent"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：agentic"
+        },
+        {
+          "id": "2612.37754",
+          "version": 1,
+          "title": "EgoUniVerse: Unified Egocentric World Modeling via Video-Like Embodied Representations",
+          "summary": "In an egocentric video, the wearer's motion shapes both the camera trajectory and the visual observations, inherently coupling video, camera, and full-body motion. We present EgoUniVerse, a unified egocentric world model that jointly models video, metric head-camera trajectory, and gravity-aligned full-body motion. A single model handles three tasks: it generates all three signals from only a first frame and a text prompt, recovers camera and body motion from a video alone, and synthesizes video that follows a given camera and body motion. Our key idea is to represent camera and body pose as video-like 2D maps. We introduce a canonical body map that stores the full body, including the parts outside the view, and process the maps with an embodied tower coupled to a pretrained video transformer to leverage its strong priors. We further apply flow matching on the manifold of camera and body poses, tightly coupling the three signals through these maps. On NymeriaPlus and Ego-Exo4D, EgoUniVerse outperforms specialized estimators and video generators in reconstruction and simulation and generates consistent video, camera, and body motion.",
+          "authors": [
+            "Kyungwon Cho",
+            "Byungjun Kim",
+            "Shengze Wang",
+            "Taeksoo Kim",
+            "Hyunsoo Cha",
+            "Alex Trevithick",
+            "Shalini De Mello",
+            "Hanbyul Joo"
+          ],
+          "published": "2026-12-22T18:59:59Z",
+          "updated": "2026-12-22T18:59:59Z",
+          "url": "https://arxiv.org/abs/2612.37754",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.38689",
+          "version": 1,
+          "title": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+          "summary": "Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory's endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts.",
+          "authors": [
+            "Hong Hong",
+            "Feiyu Liao",
+            "Haitao Wang",
+            "Guowei Zou",
+            "Yukun Qian",
+            "Hejun Wu"
+          ],
+          "published": "2026-12-23T09:26:15Z",
+          "updated": "2026-12-23T09:26:15Z",
+          "url": "https://arxiv.org/abs/2612.38689",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261222T142455Z",
       "createdAt": "2026-12-22T14:24:55.640279+00:00",
