@@ -1,10 +1,116 @@
 {
   "version": 1,
-  "lastAttempt": "2026-12-25T18:52:52.581360+00:00",
-  "lastSuccess": "2026-12-25T18:52:52.581360+00:00",
+  "lastAttempt": "2026-12-28T22:47:49.217849+00:00",
+  "lastSuccess": "2026-12-28T22:47:49.217849+00:00",
   "status": "ok",
   "message": "本次新增 4 篇。",
   "batches": [
+    {
+      "id": "20261228T224749Z",
+      "createdAt": "2026-12-28T22:47:49.217849+00:00",
+      "coverage": [
+        "AI Agent",
+        "World Models"
+      ],
+      "papers": [
+        {
+          "id": "2612.36025",
+          "version": 1,
+          "title": "Interaction-Aware Diffusion for Safety-Critical Scenario Generation via Latent World Models",
+          "summary": "Effective simulation-based testing of autonomous driving systems (ADSs) requires realistic and safety-critical scenarios in which surrounding vehicles interact with the ego vehicle to expose unsafe decisions. However, search-based methods rely on costly simulation runs to observe such interactions, whereas learning-based methods are either constrained by predefined behavior templates or primarily guided by adversarial objectives that overlook the resulting interactions. In this paper, we present DiffScenario, an interaction-aware scenario generation framework that combines a conditional diffusion model with a latent world model. The world model predicts how the ego vehicle responds to candidate trajectories of surrounding vehicles and evaluates the scenario risk and interaction intensity, which are used to fine-tune the diffusion model to generate safety-critical scenarios. Furthermore, smoothness guidance during sampling ensures that the generated trajectories can be tracked by simulator controllers. We evaluate DiffScenario against four baselines on two ADSs: one end-to-end and one modular. The results show that, after filtering out false-positive collisions, DiffScenario achieves the highest valid collision rates of 21.00% and 18.50% on the two ADSs, outperforming the strongest baseline by 31.25% and 23.33%, respectively, while maintaining the realism and executability of the generated trajectories.",
+          "authors": [
+            "Huiwen Yang",
+            "Yu Zhou",
+            "Luciano Baresi",
+            "Taolue Chen"
+          ],
+          "published": "2026-12-21T23:49:33Z",
+          "updated": "2026-12-21T23:49:33Z",
+          "url": "https://arxiv.org/abs/2612.36025",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.37604",
+          "version": 1,
+          "title": "Body-of-Thought: Benchmarking Agentic Programming with Whole-body Physical Reasoning",
+          "summary": "While large language model (LLM)-based coding agents show promise in robotic manipulation, their whole-body physical reasoning capabilities remain poorly understood. We introduce Body-of-Thought (BoT), an integrated benchmark (BoTBench) and deployment framework (BoTSys) examining how coding agents rely on control abstractions at training time and adapt via real-world execution feedback at test time. BoTBench comprises 20 humanoid task domains involving coupled spatial, geometric, and dynamic constraints, non-prehensile manipulation, and tool use. Evaluating agents under a fixed budget across varying access to tools, abstractions, and simulator source code, we find they can compose whole-body skills with strong motion controllers and show promise in synthesizing new, end-to-end controllers. Yet, physical generalization and contact-rich interaction remain challenging. On hardware, BoTSys, a modular ROS2 stack for the Unitree G1, closes the physical generalization gap by using real feedback to iteratively guide simulation refinement, solution revision, and redeployment. Hardware experiments show that this iterative test-time refinement is critical for long-horizon whole-body reasoning in the real world.",
+          "authors": [
+            "Bowen Li",
+            "Ziyong Ma",
+            "Yifan Lin",
+            "Jonathan Li",
+            "Zihan Wang",
+            "Carlton Cort",
+            "Mohammad Shaheer",
+            "Samuel J Chew",
+            "Xinyao Li",
+            "Mayank Mishra",
+            "Alexis Yihong Hao",
+            "Shibo Zhao",
+            "Yuheng Qiu",
+            "Wenshan Wang",
+            "Deva Ramanan",
+            "Shaswot Shresthamali",
+            "Narishige Abe",
+            "Guanya Shi",
+            "Sebastian Scherer"
+          ],
+          "published": "2026-12-22T18:00:12Z",
+          "updated": "2026-12-22T18:00:12Z",
+          "url": "https://arxiv.org/abs/2612.37604",
+          "topics": [
+            "AI Agent"
+          ],
+          "primaryTopic": "AI Agent",
+          "related": false,
+          "reason": "主题匹配：tool use"
+        },
+        {
+          "id": "2612.36031",
+          "version": 1,
+          "title": "GP-JEPA: Learning Distributional World Models under Partial Observability with Gaussian Processes",
+          "summary": "Partial observability creates two distinct challenges for a world model: preserving information about the system and predicting a distribution over its future given uncertain measurements. We introduce GP-JEPA, an action-free joint-embedding predictive architecture that propagates uncertainty from causal Gaussian process (GP) observation filtering through a shared deep GP encoder to probabilistic latent dynamics. The predictive objective matches the encoded future distribution by Kullback-Leibler (KL) divergence; an auxiliary observation likelihood anchors the representation without prescribing a population embedding density. On development validation partitions of RAPID paediatric ward monitoring and VitalDB surgical monitoring, the jointly trained GP model reduces latent prediction error relative to its own persistence reference by 9.3% and 7.0%, respectively, and reduces observed heart-rate MSE by 9.9% and 24.2% relative to the neural-stack control, with mixed results on other channels. A 160-fit frozen-representation benchmark and an 18-fit deep GP extension separate transition capacity from encoder adaptation. A matched objective ablation reduces expected negative log likelihood from .6813 to .4175 whilst increasing mean prediction error, and high-path inference diagnostics show comparable distributional scores for larger deep GPs and probabilistic neural predictors. The results establish complementary rather than interchangeable criteria for evaluating probabilistic representations: information retention, dynamical skill, distributional fit and realised surprise. We report held-out development validation, not independent clinical or confirmatory performance.",
+          "authors": [
+            "Iain Rice",
+            "Finn Dudley"
+          ],
+          "published": "2026-12-21T23:58:26Z",
+          "updated": "2026-12-21T23:58:26Z",
+          "url": "https://arxiv.org/abs/2612.36031",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        },
+        {
+          "id": "2612.36767",
+          "version": 1,
+          "title": "Certified Directional Re-Screening for Real-Time Planning With Learned World Models",
+          "summary": "Sampling-based model predictive control with a learned world model scores a library of candidate action sequences, keeps a few survivors, and may receive several state updates before the next cycle. Re-scoring only the survivors can miss a better pruned candidate; re-scoring the whole library repeats most of the work. We ask when a pruned candidate can be discarded without changing the decision. We first show that norm-based triggers are ill-suited to this task: near a safety boundary, an isotropic trigger that never misses a switch fires with probability tending to one as the dimension grows, even when scaled by the gradient norm. We then propose certified directional re-screening. Each trajectory cost is split into a smooth part and monotone, possibly discontinuous, barrier terms, and trajectory sensitivities computed once per cycle give lower bounds after the update. A deterministic certificate based on layerwise curvature bounds of tanh networks returns the full re-scoring decision; a split-conformal variant does so with probability at least 1-alpha and remains effective for the deeper and higher-dimensional models we test, including a latent world model with learned cost and clearance heads. On five benchmarks with state or latent dimension up to 16, the conformal certificate re-evaluates 1.5-17.4% of the pruned candidates without missing a switch and needs 1.9-14.8 times fewer rollouts than its isotropic counterpart. End-to-end CPU latency falls by up to 2.5 times; in closed loop on the unicycle, decisions match full re-planning and, after a per-cycle preparation, each update is answered about three times faster.",
+          "authors": [
+            "Gen Zhang",
+            "Yingying Wang"
+          ],
+          "published": "2026-12-22T10:53:52Z",
+          "updated": "2026-12-22T10:53:52Z",
+          "url": "https://arxiv.org/abs/2612.36767",
+          "topics": [
+            "World Models"
+          ],
+          "primaryTopic": "World Models",
+          "related": false,
+          "reason": "主题匹配：world model"
+        }
+      ],
+      "note": ""
+    },
     {
       "id": "20261225T185252Z",
       "createdAt": "2026-12-25T18:52:52.581360+00:00",
